@@ -1,6 +1,4 @@
 # MilestoneOS — Hackathon Architecture & Integration Research
-**Event:** PayPal AI Hackathon 2026  
-**Project:** MilestoneOS  
 **Status:** Phase 1 Architectural Blueprint & Documentation  
 
 ---
